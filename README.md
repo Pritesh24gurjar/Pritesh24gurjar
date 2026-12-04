@@ -61,5 +61,6 @@ Outside of my personal repositories, I build and operate production AI and cloud
 
 ## Connect
 
+- **Portfolio:** [pritesh24gurjar.github.io](https://pritesh24gurjar.github.io)
 - **GitHub:** [github.com/Pritesh24gurjar](https://github.com/Pritesh24gurjar)
 - **LinkedIn:** [linkedin.com/in/pritesh-gurjar-aa3b87175](https://www.linkedin.com/in/pritesh-gurjar-aa3b87175/)
